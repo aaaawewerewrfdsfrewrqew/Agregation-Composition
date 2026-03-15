@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Agregation, Composition/Agregation, Composition.vcxproj" Id="00faf905-1ce8-46b2-8a60-cadb695d240b" />
+</Solution>
